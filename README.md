@@ -1,11 +1,8 @@
 # Besoccer Clone
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
-
-🔗 **Démo en ligne** : https://ndagua.github.io/besoccer-clone/
-💻 **Stack** : HTML5, CSS3
+> ⚠️ Projet non abouti : le dépôt ne contient pour l'instant que la structure de départ
+> (`index.html` vide et `style.css` vide). Le README ci-dessous décrit l'objectif visé, pas
+> l'état actuel du code.
 
 ## Description du projet
 
