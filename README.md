@@ -1,5 +1,12 @@
 # Besoccer Clone
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
+
+🔗 **Démo en ligne** : https://ndagua.github.io/besoccer-clone/
+💻 **Stack** : HTML5, CSS3
+
 ## Description du projet
 
 Ce projet est une copie d'une interface de site web de football inspirée du style de Besoccer. L'objectif est de reproduire visuellement une page d'accueil ou une page de présentation avec HTML et CSS, tout en respectant une structure claire, un design responsive et une expérience utilisateur agréable.
